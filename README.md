@@ -1,4 +1,4 @@
-# 🏙️ Bursa City Guide Application
+#  Bursa City Guide Application
 
 [![ASP.NET MVC](https://img.shields.io/badge/ASP.NET_MVC-5-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
@@ -8,9 +8,9 @@
 A multi-layer software project consisting of a city guide website built with **ASP.NET MVC 5** and a companion **Android mobile app**.
 The platform presents tourist attractions, districts, and population data for the city of Bursa through a user-friendly interface.
 
-🔗 **Live Demo:** [bursa0106.somee.com](http://www.bursa0106.somee.com)
+ **Live Demo:** [bursa0106.somee.com](http://www.bursa0106.somee.com)
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
@@ -19,7 +19,7 @@ The platform presents tourist attractions, districts, and population data for th
 - [Getting Started](#-getting-started)
 - [Author](#-author)
 
-## ✨ Features
+##  Features
 
 ### Web Application (ASP.NET MVC 5)
 - Built with ASP.NET MVC 5
@@ -42,7 +42,7 @@ The platform presents tourist attractions, districts, and population data for th
 - Clean, user-friendly interface
 - Stays in sync with the web platform
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -51,7 +51,7 @@ The platform presents tourist attractions, districts, and population data for th
 | **Frontend** | HTML, CSS, Bootstrap |
 | **Mobile** | Android Studio, Java, WebView |
 
-## 📂 Project Structure
+##  Project Structure
 
 | File / Folder | Description |
 |---|---|
@@ -65,11 +65,11 @@ The platform presents tourist attractions, districts, and population data for th
 | `favicon.ico` | Site icon |
 | `project-report.pdf` | Detailed project report (PDF) |
 
-## 📸 Screenshots
+##  Screenshots
 
 Screenshots of the website, the Android app interface, and the admin panel are available in `project-report.pdf`.
 
-## 🚀 Getting Started
+##  Getting Started
 
 This repository is shared for source-code reference. A live demo is available at [bursa0106.somee.com](http://www.bursa0106.somee.com).
 
@@ -81,7 +81,7 @@ This repository is shared for source-code reference. A live demo is available at
 1. Open the `WebApp/` folder in Android Studio.
 2. Update the URL inside `MainActivity.java` to integrate it into your own project.
 
-## 👤 Author
+##  Author
 
 **Sedanur Peker**
-📧 sedanurpeker05@gmail.com
+ sedanurpeker05@gmail.com
