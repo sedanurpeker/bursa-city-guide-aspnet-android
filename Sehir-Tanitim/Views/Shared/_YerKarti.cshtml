@@ -1,0 +1,8 @@
+﻿@model Sehir_Tanitim.Models.Siniflar.TouristPlace
+<article class="yer">
+    <img src="@Url.Content(string.IsNullOrEmpty(Model.GorselUrl) ? "~/Content/images/gorsel-yok.svg" : Model.GorselUrl)" alt="" loading="lazy" />
+    <div class="yer-metin">
+        <h3><a href="@Url.Action("Detay", "TouristPlaces", new { id = Model.Id })">@Model.Ad</a></h3>
+        <p>@Model.Aciklama</p>
+    </div>
+</article>

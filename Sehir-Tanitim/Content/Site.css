@@ -1,0 +1,351 @@
+﻿:root {
+    --yesil: #1d5c48;
+    --yesil-koyu: #123d30;
+    --turkuaz: #16808c;
+    --zemin: #f4f7f5;
+    --cizgi: #d8e1dc;
+    --metin: #22302a;
+    --soluk: #55665e;
+    --bs-link-color: #16707b;
+    --bs-link-hover-color: #123d30;
+}
+
+body {
+    background: var(--zemin);
+    color: var(--metin);
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--turkuaz);
+    outline-offset: 2px;
+}
+
+h1, h2, h3 {
+    font-weight: 700;
+    text-wrap: balance;
+}
+
+/* Üst menü */
+.ust-menu {
+    background: var(--yesil-koyu);
+}
+
+.ust-menu .navbar-brand {
+    font-weight: 700;
+}
+
+.ust-menu .nav-link {
+    color: #d5e5dd;
+}
+
+.ust-menu .nav-link:hover,
+.ust-menu .nav-link.active {
+    color: #fff;
+}
+
+.ust-menu .nav-link.active {
+    box-shadow: inset 0 -2px 0 #7fd0c4;
+}
+
+/* Ortak parçalar */
+.btn-yesil {
+    background: var(--yesil);
+    color: #fff;
+}
+
+.btn-yesil:hover,
+.btn-yesil:focus {
+    background: var(--yesil-koyu);
+    color: #fff;
+}
+
+.sayfa {
+    padding-bottom: 3rem;
+    padding-top: 2.5rem;
+}
+
+.sayfa-aciklama {
+    color: var(--soluk);
+    max-width: 65ch;
+}
+
+.kaynak {
+    color: var(--soluk);
+    font-size: .875rem;
+}
+
+/* Ana sayfa slider */
+.slider {
+    background: var(--yesil-koyu);
+    position: relative;
+}
+
+.slider img,
+.slider-bos {
+    height: clamp(340px, 62vh, 600px);
+    object-fit: cover;
+    width: 100%;
+}
+
+.slider-yazi {
+    background: linear-gradient(to top, rgba(10, 32, 25, .85), rgba(10, 32, 25, 0));
+    bottom: 0;
+    color: #fff;
+    left: 0;
+    padding: 7rem 0 3rem;
+    pointer-events: none;
+    position: absolute;
+    right: 0;
+}
+
+.slider-yazi h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.slider-yazi p {
+    font-size: 1.125rem;
+    max-width: 52ch;
+}
+
+.slider-yazi a {
+    pointer-events: auto;
+}
+
+.slider .carousel-indicators {
+    margin-bottom: .75rem;
+}
+
+/* Sayılar */
+.sayilar {
+    background: #fff;
+    border-bottom: 1px solid var(--cizgi);
+}
+
+.sayilar dl {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 4rem;
+    margin: 0;
+    padding: 1.5rem 0;
+}
+
+.sayilar dt {
+    color: var(--soluk);
+    font-weight: 400;
+}
+
+.sayilar dd {
+    color: var(--yesil);
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Turistik yer kartları */
+.yerler {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+
+.yer {
+    background: #fff;
+    border: 1px solid var(--cizgi);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.yer img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    width: 100%;
+}
+
+.yer-metin {
+    padding: 1rem 1.25rem 1.25rem;
+}
+
+.yer h2,
+.yer h3 {
+    font-size: 1.25rem;
+}
+
+.yer p {
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    color: var(--soluk);
+    display: -webkit-box;
+    margin: 0;
+    overflow: hidden;
+}
+
+.yer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Kartın tamamını tıklanabilir yapar */
+.yer a::after {
+    content: "";
+    inset: 0;
+    position: absolute;
+}
+
+.yer:hover {
+    border-color: var(--turkuaz);
+}
+
+.yer:hover a {
+    color: var(--turkuaz);
+}
+
+.detay-gorsel {
+    border-radius: 6px;
+    max-height: 560px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.detay-metin,
+.tanitim-metin {
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    max-width: 70ch;
+    white-space: pre-line;
+}
+
+.tanitim-gorsel {
+    display: block;
+    max-height: 320px;
+    min-height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Tablolar */
+.tablo {
+    background: #fff;
+    border: 1px solid var(--cizgi);
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+.tablo table {
+    margin: 0;
+}
+
+.tablo thead th {
+    background: var(--yesil);
+    color: #fff;
+    white-space: nowrap;
+}
+
+.tablo th,
+.tablo td {
+    padding: .7rem 1rem;
+}
+
+.sayi {
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+.sirala {
+    background: none;
+    border: 0;
+    color: inherit;
+    font-weight: inherit;
+    padding: 0;
+}
+
+.sirala::after {
+    content: " \2195";
+    opacity: .6;
+}
+
+th[aria-sort="ascending"] .sirala::after {
+    content: " \2191";
+    opacity: 1;
+}
+
+th[aria-sort="descending"] .sirala::after {
+    content: " \2193";
+    opacity: 1;
+}
+
+/* Nüfusun kadın ve erkek dağılımı */
+.dagilim {
+    display: flex;
+    gap: 2px;
+    height: 12px;
+    min-width: 160px;
+}
+
+.dagilim span:first-child {
+    background: var(--turkuaz);
+}
+
+.dagilim span:last-child {
+    background: #d08a2e;
+    flex: 1;
+}
+
+.renk {
+    border-radius: 2px;
+    display: inline-block;
+    height: .75rem;
+    margin-right: .35rem;
+    width: .75rem;
+}
+
+.renk-kadin {
+    background: var(--turkuaz);
+}
+
+.renk-erkek {
+    background: #d08a2e;
+}
+
+/* Giriş ve kayıt */
+.hesap {
+    background: #fff;
+    border: 1px solid var(--cizgi);
+    border-radius: 6px;
+    margin: 0 auto;
+    max-width: 440px;
+    padding: 2rem;
+}
+
+.field-validation-error {
+    color: #b02a37;
+    font-size: .875rem;
+}
+
+.alt-bilgi {
+    background: var(--yesil-koyu);
+    color: #d5e5dd;
+    font-size: .875rem;
+    padding: 1.5rem 0;
+}
+
+.alt-bilgi a {
+    color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-item {
+        transition: none !important;
+    }
+}

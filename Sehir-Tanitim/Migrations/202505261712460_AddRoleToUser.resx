@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Target"><value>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</value></data>
+  <data name="DefaultSchema"><value>dbo</value></data>
+  </root>

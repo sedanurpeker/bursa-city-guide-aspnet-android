@@ -1,0 +1,22 @@
+﻿@model IEnumerable<Sehir_Tanitim.Models.Siniflar.TouristPlace>
+@{
+    ViewBag.Title = "Turistik Yerler";
+}
+
+<div class="container sayfa">
+    <h1>Turistik Yerler</h1>
+    <p class="sayfa-aciklama mb-4">Bursa'da görülmesi gereken tarihi yapılar ve doğal güzellikler.</p>
+    @if (Model.Any())
+    {
+        <div class="yerler">
+            @foreach (var yer in Model)
+            {
+                @Html.Partial("_YerKarti", yer)
+            }
+        </div>
+    }
+    else
+    {
+        <p>Henüz turistik yer eklenmemiş.</p>
+    }
+</div>

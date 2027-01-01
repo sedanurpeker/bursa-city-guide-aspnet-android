@@ -1,0 +1,12 @@
+﻿@model Sehir_Tanitim.Models.Siniflar.TouristPlace
+@{
+    ViewBag.Title = Model.Ad;
+}
+
+<article class="container sayfa">
+    <p><a href="@Url.Action("Index")">Turistik Yerler</a></p>
+    <h1 class="mb-4">@Model.Ad</h1>
+    <img class="detay-gorsel mb-4" src="@Url.Content(string.IsNullOrEmpty(Model.GorselUrl) ? "~/Content/images/gorsel-yok.svg" : Model.GorselUrl)" alt="@Model.Ad" />
+    <p class="detay-metin">@Model.Aciklama</p>
+    <a class="btn btn-yesil" href="https://www.google.com/maps/search/?api=1&amp;query=@Uri.EscapeDataString(Model.Ad + " Bursa")" target="_blank" rel="noopener">Haritada aç</a>
+</article>

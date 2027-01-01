@@ -1,3 +1,4 @@
 <resources>
-    <string name="app_name">Web App</string>
+    <string name="app_name">Bursa Rehberi</string>
+    <string name="site_url" translatable="false">http://www.bursa0106.somee.com/</string>
 </resources>

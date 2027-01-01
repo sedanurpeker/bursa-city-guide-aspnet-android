@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Target"><value>H4sIAAAAAAAEAO1Z227jNhB9L9B/EPTUAonlJC9tIO/C6yRFsOskWCUL9KmgpbFDhKJUXgJ7f60P/aT+Qkf3i2VZsp1tugjyklCcM8OZQ3J48s9ff9vvlz4znkFIGvCReTIYmgZwN/AoX4xMrebHv5jv3/34g33p+UvjSzbvLJqHllyOzEelwnPLku4j+EQOfOqKQAZzNXAD3yJeYJ0Oh79aJycWIISJWIZhf9ZcUR/iP/DPScBdCJUmbBp4wGQ6jl+cGNW4IT7IkLgwMh14pOKPe8IpIgyS+QOHcjpnRJjGmFEio1lsbhqE80ARhSGfP0hwlAj4wglxgLD7VQg4b06YhHQp58X0rqsankarsgrDDMrVUgV+T8CTszRNVt18p2SbeRoxkZeYcLWKVh0nc2ReUKkEdZVp1J2dT5iIJm7J9SBDODLiecfpvKOcJsim6OfImGimtIARB60EYUfGnZ4x6n6E1X3wBHzENWPlaDFe/FYZwKE7EYQg1OozzNM1XHumYVXtrLphblaySVZ3zdXZqWncoHMyY5CToZQJRwUCfgMOgijw7ohSIHiEAXE617zXfI1zX8g93FGmMSXLT8AX6hH32hD30BVdgpeNpP4fOMUNiEZKaGiIr93njZ5ruW2J7RC/66+3zNW+7gNjWwXFWol3F4SapazelXoFxhv5NlaRsv1oEDPJISsq6X5AHwleJ4cAuhRP8NQfqDM1HUY9ELvTMrF/o+QmX1eBCh4EazkU8df9D8XO9b4PtMBL7I5hZ7F71csob7Xf5Kv1LvwGZcceUxGK0afxfNBCkmgQlk09EPaLafll6ry6ugTUAVVrp/DqLaJI+tBB0WpZ7SDFtdYEU744twAlB1ETSHbEbQEoc7oJprpzmqqQ57to5q2km8+6fmtD229PSRgiQ0rPgHTEcJI3wOTY6d8R+wmG5cqGxjiPNveEbCcLqH1F1xjpFRVSXRBFZiTi4MTz16ZV2LUh1ZmrOoHqe71IfmYR/Z4WulOHXocsMnqFi/RxA8frhTy00vNgzTR+lRGEbzhMJgHTPt90ILVZj2vW417WadNbBkiHumOUut4yTml4Hcu2anms185aK17tiK6zoRNXyufE4dhSOl/686XN+GUYE/e3lUpFAz05kzWTa8zJPnTHq3S5ZbzKh+54lWa3jFf58Go4mV05h+NjelX15+Imw5fhYd7UliHywVdTn+qNfrgqVTqB/rVqN/8v75oXrdNal1SfknvPu6VaV2SnHcp2xXStZUmmmAam5TnaKVjilVTgD6IJA+dPNmEU11tMmGLt5yBV8kIxT4cnpzWl9fWonpaUHusofX7zZxaNsrr1IdVTFSleVvyZCPcxksHrOuM+ImIc9L4S4naQXQTE76OAJaVul1w36HS7wDSodLvANGh0B6x909X+v617TQ7Ldu9PPln+/CIS1/eRtvXzbv+M1dWh9Wd+N/mnVf1J7t2R6c0CXEESaUk36iwObdGGmtxUlKVO4lGLdtTkIFeceghLW3WlJkc1ZWpH6Wm9ebKt8j+l7QuQdFFARP+i5uBGCSxAsznXfB5kHMWVliPKptQoPAVFPGTWWCg6J67Cz7gaGcuiXwjT0Tnqz8C75rdahVqNpQR/xioiq221+4/1tWrM9m0YU+AQS8AwKS4BbvkHTZmXx33VsPU2QESbLD0XMCpHRefDYpUj3QS8I1CavgsIgUenyj34IbId5C1eaM+wS2wPEj7BgrirrAfeDLK9ENW02xeULATxZYpR2OOfyGHPX777F83Hr9WbIQAA</value></data>
+  <data name="DefaultSchema"><value>dbo</value></data>
+  </root>

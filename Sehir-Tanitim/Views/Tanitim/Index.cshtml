@@ -1,0 +1,17 @@
+﻿@model Sehir_Tanitim.Models.Siniflar.Introduction
+@{
+    ViewBag.Title = "Tanıtım";
+}
+
+<img class="tanitim-gorsel" src="@Url.Content("~/Content/images/bursa-panorama.jpg")" alt="Uludağ'ın eteklerindeki Bursa evleri" />
+<div class="container sayfa">
+    <h1 class="mb-4">Bursa'yı tanıyın</h1>
+    @if (Model != null)
+    {
+        <p class="tanitim-metin">@Model.Description</p>
+    }
+    else
+    {
+        <p>Henüz tanıtım metni eklenmemiş.</p>
+    }
+</div>
