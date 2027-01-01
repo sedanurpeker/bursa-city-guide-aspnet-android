@@ -1,0 +1,39 @@
+﻿@{
+    ViewBag.Title = "Fotoğraf Kaynakları";
+    var fotograflar = new[]
+    {
+        new { Ad = "Ulu Cami", Kisi = "Derbrauni", Dosya = "Bursa_Ulu_Cami_2024.jpg", Lisans = "CC BY 4.0", Adres = "by/4.0" },
+        new { Ad = "Yeşil Türbe", Kisi = "Carlos Delgado", Dosya = "Yeşil_Türbe_-_01.jpg", Lisans = "CC BY-SA 3.0", Adres = "by-sa/3.0" },
+        new { Ad = "Cumalıkızık", Kisi = "Dosseman", Dosya = "Bursa_Cumalıkızık_in_the_spring_2014_0116.jpg", Lisans = "CC BY-SA 4.0", Adres = "by-sa/4.0" },
+        new { Ad = "Koza Han", Kisi = "Dosseman", Dosya = "Bursa_Koza_Han_in_2014_7183.jpg", Lisans = "CC BY-SA 4.0", Adres = "by-sa/4.0" },
+        new { Ad = "Bursa manzarası", Kisi = "Dosseman", Dosya = "Bursa_View_october_2018_7533_Panorama.jpg", Lisans = "CC BY-SA 4.0", Adres = "by-sa/4.0" },
+        new { Ad = "Uludağ", Kisi = "Kartal Arikan", Dosya = "Uludağ_-_Olympos_Misios.jpg", Lisans = "CC BY-SA 4.0", Adres = "by-sa/4.0" },
+        new { Ad = "İznik Gölü", Kisi = "Anatolian Citizen", Dosya = "Lake_Iznik_Evening.jpg", Lisans = "CC BY-SA 4.0", Adres = "by-sa/4.0" }
+    };
+}
+
+<div class="container sayfa">
+    <h1>Fotoğraf Kaynakları</h1>
+    <p class="sayfa-aciklama mb-4">Sitedeki hazır fotoğraflar Wikimedia Commons'tan alındı, kırpıldı ve küçültüldü.</p>
+    <div class="tablo">
+        <table class="table">
+            <thead>
+                <tr>
+                    <th scope="col">Fotoğraf</th>
+                    <th scope="col">Fotoğrafçı</th>
+                    <th scope="col">Lisans</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var f in fotograflar)
+                {
+                    <tr>
+                        <td><a href="https://commons.wikimedia.org/wiki/File:@f.Dosya">@f.Ad</a></td>
+                        <td>@f.Kisi</td>
+                        <td><a href="https://creativecommons.org/licenses/@f.Adres/">@f.Lisans</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

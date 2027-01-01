@@ -1,0 +1,40 @@
+﻿@model Sehir_Tanitim.Models.ViewModels.RegisterViewModel
+@{
+    ViewBag.Title = "Kayıt Ol";
+}
+
+<div class="container sayfa">
+    <div class="hesap">
+        <h1 class="h3 mb-4">Kayıt Ol</h1>
+        @if (ViewBag.ErrorMessage != null)
+        {
+            <div class="alert alert-danger" role="alert">@ViewBag.ErrorMessage</div>
+        }
+        @using (Html.BeginForm())
+        {
+            @Html.AntiForgeryToken()
+            <div class="mb-3">
+                @Html.Label("Ad", "Ad", new { @class = "form-label" })
+                @Html.TextBoxFor(m => m.Ad, new { @class = "form-control", autocomplete = "given-name" })
+                @Html.ValidationMessageFor(m => m.Ad)
+            </div>
+            <div class="mb-3">
+                @Html.Label("Soyad", "Soyad", new { @class = "form-label" })
+                @Html.TextBoxFor(m => m.Soyad, new { @class = "form-control", autocomplete = "family-name" })
+                @Html.ValidationMessageFor(m => m.Soyad)
+            </div>
+            <div class="mb-3">
+                @Html.Label("Email", "E-posta", new { @class = "form-label" })
+                @Html.TextBoxFor(m => m.Email, new { @class = "form-control", type = "email", autocomplete = "email" })
+                @Html.ValidationMessageFor(m => m.Email)
+            </div>
+            <div class="mb-4">
+                @Html.Label("Sifre", "Şifre (en az 8 karakter)", new { @class = "form-label" })
+                @Html.PasswordFor(m => m.Sifre, new { @class = "form-control", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(m => m.Sifre)
+            </div>
+            <button type="submit" class="btn btn-yesil w-100">Kayıt Ol</button>
+        }
+        <p class="mt-3 mb-0">Hesabınız var mı? <a href="@Url.Action("Login", "Account")">Giriş yapın</a></p>
+    </div>
+</div>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+<resheader name="resmimetype"><value>text/microsoft-resx</value></resheader><resheader name="version"><value>1.3</value></resheader><resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader><data name="Target"><value>H4sIAAAAAAAEAO1a227jNhB9L9B/EPTUAomVOCjQBvYusk6yCHZzwSq7QJ8KRqIdIhTpklRg99f60E/qL3R0p+6SLafeIMhLTHHOkDOH5HCG//79z+T9yqPGMxaScDY1j0dHpoGZw13CFlPTV/PDX8337378YXLheivjW9LvJOgHkkxOzUellqeWJZ1H7CE58ogjuORzNXK4ZyGXW+Ojo9+s42MLA4QJWIYx+eIzRTwc/oCfM84cvFQ+otfcxVTG7fDFDlGNG+RhuUQOnpo2fiTij3vECCCMov4jmzAyp0iYxhklSAa96Nw0EGNcIQVDPv0qsa0EZwt7CQ2I3q+XGPrNEZU4nspp1r3rrI7GwaysTDCBcnypuNcT8PgkNpNVFN/I2GZqRjDkBRhcrYNZh8acmudEKkEcZRpFZaczKoKOLbYeJQgHRtjvMO53kNIE2BT8HRgznypf4CnDvhKIHhh3/gMlzie8vudPmE2ZT6k+WhgvfMs1QNOd4Ess1PoLnsdzuHJNw8rLWUXBVEyTiWZ3xdTJ2DRuQDl6oDglg2YJW3GBP2KGBVLYvUNKYcECDByas6S9oOss1QXcgxVlGtdo9RmzhXqEtXYEa+iSrLCbtMT6vzICCxCElPBxxfiadd74c1+2TbEZ4nf/r1vq+J7fB2ZiZRRrJB6ACe76TsTrTcmno7wRsE7XOZaOIMvI1LVMhH+3Z2Jn/9/xpU/Rdt7PMN58X7uKCd1uGwh3EhutiSTbAX1CEE4MAXQhnvBTf6DO1LQpcbHYnJaR/Bsl63RdcsW/Cro3W9E99wUEMXcUIsvNva6jvPm+TldjLDSI2yt0OuSJIg+9vOaPXEhMh+H6RtSG+84WG1kg/Ubljaj8y06iepuv0ctrvfAQaWLwjq4wNpkL3KB2vBOtX/j/fDDNOFOIACnjAX3whURBI15V3dJhjcarWcbK89OLQG2sChd+uBxmo4gyJaMsGWA1g+jXriqg/OWuBSyL4qug9HtCC1AUd1WBJBFdC4B+hFfB5AOFFrBg86wCibbkKj6kns8SX1aU+UoyZFZNimxyjZZL4KqWMotbDDvKl80O7f7ZIy/CsBxZkURKR5tqgu0ULXDhK6iGkV4SIdU5UugBBath5nqlbjme15g2UVWkcvEwyYyeSAT/xyzplM0qQmYWvYRJenBChPPF6dC0VFpJNMxgIoCvOK1mnPoeqzvxmqTPCtJnvaTjBJEOEDd1x9AyRDqO1lzGmlgFOxZ9Z5WcV4gBimzoxJX8jjUcX3I7XX/ONIvvhje5bJAOk/uwN57Tj4fh/KYdK/291iS8G5+FWZzcGgsaeq72JGVSWvPJh+54uVyOjpf70B0vl9LR8XIf9oaTSaQxHB/jCKU/F+sEd8PDNHWjQ6SNe+OffCA3nJdyAWB/XzWL72OUkKVOchhpa3ckLRWiQ2nNe8OeKHIfjjVhxN+fLdVi+8iSOC2hA8RNPU6AKMmQ2/ujph7jiDIGuXFETd0xwvu/jhA2vDA3SzfCYpdUe3ozLNwAJ/FtrP0lRel6FnUxDTDMc3C2gBHXUmFvFHQY2X/SGSUw36zDNfB+jqWK0n3m+Oh4XHiBsT+vISwpXdrxScSL5yxJYNXWrGTf7HcKz56RcB6D5zHF5N02jwvCQW/7tKAdZLOHBa/DhRX1+8SXP3lo9fMOavKvw3Ba8XsTmlaUvjeBqSh8bwJTUfYecNlU3SO+W78XKsw7WSz1wfx3a7byUdHFYhU4hYLrdmilImot3LaF0tfqxVKNcJuy41CguariYKFJrmhYiTruD6rVBIfbSop1vnKZpLm+lBXrGup4USw/Nd0HDjOIRqpVAHuU+VqrfFWqCnXCzoXAljpglapcFbFTobChTlilIK0u9igittYQqxQVqpAdyoy1VcYq+LguuWEBsnytnFj6M/4JxKpkkUEEj/oZDgmQgSZ9rticJ0sNZqSPKOlSWInXWCEX1seZUGSOHAWfwUgyLNN/Q9QP95UH7F6xW18tfXUmJfYeaO4tx8Rq1h9WWfNjntyGwbccYgowTAJTwLfsg0+om477smIDqYEItor4wIBR2So4OBbrFOmGs45AsfnO8RKz4Li5x94SFhGWtxCvPuNNxgb0+owXyFkn2YF6kHZH5M0+OSdoIZAnY4xMHn4Ch11v9e4/NL2LaM0yAAA=</value></data>
+  <data name="DefaultSchema"><value>dbo</value></data>
+  </root>

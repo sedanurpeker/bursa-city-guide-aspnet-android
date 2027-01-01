@@ -1,0 +1,52 @@
+﻿@model List<Sehir_Tanitim.Models.Siniflar.Population>
+@{
+    ViewBag.Title = "Nüfus";
+    var tr = new System.Globalization.CultureInfo("tr-TR");
+}
+
+<div class="container sayfa">
+    <h1>Bursa Nüfusu</h1>
+    <p class="sayfa-aciklama mb-4">Yıllara göre toplam nüfus ile kadın ve erkek dağılımı.</p>
+    @if (Model.Any())
+    {
+        <p>
+            <span class="me-3"><span class="renk renk-kadin"></span>Kadın</span>
+            <span><span class="renk renk-erkek"></span>Erkek</span>
+        </p>
+        <div class="tablo">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">Yıl</th>
+                        <th scope="col" class="sayi">Toplam</th>
+                        <th scope="col" class="sayi">Kadın</th>
+                        <th scope="col" class="sayi">Erkek</th>
+                        <th scope="col">Dağılım</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var yil in Model)
+                    {
+                        var toplam = (double)yil.KadinSayisi + yil.ErkekSayisi;
+                        var oran = toplam > 0 ? yil.KadinSayisi / toplam : 0;
+                        <tr>
+                            <th scope="row">@yil.Yil</th>
+                            <td class="sayi">@yil.NufusSayisi.ToString("N0", tr)</td>
+                            <td class="sayi">@yil.KadinSayisi.ToString("N0", tr)</td>
+                            <td class="sayi">@yil.ErkekSayisi.ToString("N0", tr)</td>
+                            <td class="align-middle">
+                                <div class="dagilim" role="img" aria-label="Kadın @oran.ToString("P1", tr), erkek @((1 - oran).ToString("P1", tr))">
+                                    <span style="width: @((oran * 100).ToString("F2", System.Globalization.CultureInfo.InvariantCulture))%"></span><span></span>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <p>Henüz nüfus verisi eklenmemiş.</p>
+    }
+</div>

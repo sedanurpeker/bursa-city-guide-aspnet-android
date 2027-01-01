@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title - Admin Paneli</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="@Url.Content("~/Content/w3.css")">
+    <link rel="stylesheet" href="@Url.Content("~/Content/fontawesome/css/fontawesome.min.css")">
+    <link rel="stylesheet" href="@Url.Content("~/Content/fontawesome/css/solid.min.css")">
+    <style>
+        body {
+            background: #f4f7f5;
+            color: #22302a;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: inherit;
+        }
+
+        .panel-menu {
+            background: #123d30;
+            bottom: 0;
+            left: 0;
+            overflow-y: auto;
+            position: fixed;
+            top: 0;
+            width: 230px;
+        }
+
+        .panel-menu h3 {
+            color: #fff;
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin: 0;
+            padding: 20px 16px;
+        }
+
+        .panel-menu a {
+            color: #d5e5dd;
+            display: block;
+            padding: 12px 16px;
+            text-decoration: none;
+        }
+
+        .panel-menu a i {
+            width: 24px;
+        }
+
+        .panel-menu a:hover,
+        .panel-menu a.active {
+            background: #1d5c48;
+            color: #fff;
+        }
+
+        .content {
+            margin-left: 230px;
+            overflow-x: auto;
+            padding: 20px;
+        }
+
+        .content .w3-teal,
+        .content .w3-teal:hover {
+            background: #1d5c48 !important;
+        }
+
+        .content .w3-text-teal {
+            color: #1d5c48 !important;
+        }
+
+        @@media (max-width: 800px) {
+            .panel-menu {
+                display: flex;
+                overflow-x: auto;
+                position: static;
+                white-space: nowrap;
+                width: auto;
+            }
+
+            .panel-menu h3 {
+                display: none;
+            }
+
+            .content {
+                margin-left: 0;
+                padding: 12px 0;
+            }
+        }
+    </style>
+</head>
+<body data-gorsel-yok="@Url.Content("~/Content/images/gorsel-yok.svg")">
+
+    <nav class="panel-menu">
+        <h3>Bursa Rehberi</h3>
+        <a href="@Url.Action("Index", "Admin")" class="@(ViewBag.ActiveMenu == "Slider" ? "active" : "")"><i class="fas fa-home"></i> Slider</a>
+        <a href="@Url.Action("TanitimGetir", "Admin")" class="@(ViewBag.ActiveMenu == "Tanıtım" ? "active" : "")"><i class="fas fa-landmark"></i> Tanıtım</a>
+        <a href="@Url.Action("NufusGetir", "Admin")" class="@(ViewBag.ActiveMenu == "Nüfus Dağılımı" ? "active" : "")"><i class="fas fa-chart-bar"></i> Nüfus</a>
+        <a href="@Url.Action("IlceGetir", "Admin")" class="@(ViewBag.ActiveMenu == "İlçeler" ? "active" : "")"><i class="fas fa-map-marker"></i> İlçeler</a>
+        <a href="@Url.Action("TuristikYerGetir", "Admin")" class="@(ViewBag.ActiveMenu == "Turistik Yerler" ? "active" : "")"><i class="fas fa-camera"></i> Turistik Yerler</a>
+        <a href="@Url.Action("Index", "Home")"><i class="fas fa-globe"></i> Siteye Git</a>
+        <a href="@Url.Action("Logout", "Account")"><i class="fas fa-sign-out-alt"></i> Çıkış Yap (@Session["UserName"])</a>
+    </nav>
+
+    <div class="content">
+        @RenderBody()
+    </div>
+
+    <script src="@Url.Content("~/Scripts/site.js")"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

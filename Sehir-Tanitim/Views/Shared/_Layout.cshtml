@@ -1,0 +1,73 @@
+﻿@{
+    var sayfa = (string)ViewContext.RouteData.Values["controller"];
+    var uye = Session["UserId"] != null;
+}
+@helper MenuLink(string metin, string controller, string aktif)
+{
+    <li class="nav-item">
+        <a class="nav-link @(controller == aktif ? "active" : "")" href="@Url.Action("Index", controller)">@metin</a>
+    </li>
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewBag.Title - Bursa Rehberi</title>
+    @Styles.Render("~/Content/css")
+</head>
+<body data-gorsel-yok="@Url.Content("~/Content/images/gorsel-yok.svg")">
+    <nav class="navbar navbar-expand-lg navbar-dark ust-menu">
+        <div class="container">
+            <a class="navbar-brand" href="@Url.Action("Index", "Home")">Bursa Rehberi</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav me-auto">
+                    @MenuLink("Ana Sayfa", "Home", sayfa)
+                    @if (uye)
+                    {
+                        @MenuLink("Tanıtım", "Tanitim", sayfa)
+                        @MenuLink("Turistik Yerler", "TouristPlaces", sayfa)
+                        @MenuLink("İlçeler", "Districts", sayfa)
+                        @MenuLink("Nüfus", "Population", sayfa)
+                    }
+                </ul>
+                <ul class="navbar-nav">
+                    @if (uye)
+                    {
+                        if ((string)Session["UserRole"] == Sehir_Tanitim.Models.Roller.Yonetici)
+                        {
+                            @MenuLink("Admin Paneli", "Admin", sayfa)
+                        }
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Logout", "Account")">Çıkış Yap (@Session["UserName"])</a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item"><a class="nav-link" href="@Url.Action("Register", "Account")">Kayıt Ol</a></li>
+                        <li class="nav-item"><a class="nav-link" href="@Url.Action("Login", "Account")">Giriş Yap</a></li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer class="alt-bilgi">
+        <div class="container">
+            <p class="mb-0">Bursa Rehberi, @DateTime.Now.Year. <a href="@Url.Action("Fotograflar", "Home")">Fotoğraf kaynakları</a></p>
+        </div>
+    </footer>
+
+    @Scripts.Render("~/bundles/bootstrap")
+    <script src="@Url.Content("~/Scripts/site.js")"></script>
+    @RenderSection("scripts", required: false)
+</body>
+</html>
